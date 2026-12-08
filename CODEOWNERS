@@ -1,0 +1,35 @@
+# Code Owners
+
+* @RasimAghayev
+
+/docs/ @RasimAghayev
+README.md @RasimAghayev
+CONTRIBUTING.md @RasimAghayev
+CODE_OF_CONDUCT.md @RasimAghayev
+SECURITY.md @RasimAghayev
+SUPPORT.md @RasimAghayev
+CHANGELOG.md @RasimAghayev
+LICENSE @RasimAghayev
+ACCESSIBILITY.md @RasimAghayev
+
+.github/ @RasimAghayev
+.gitignore @RasimAghayev
+.gitlab-ci.yml @RasimAghayev
+Makefile @RasimAghayev
+
+templates/ @RasimAghayev
+/templates/go-notifications/ @RasimAghayev
+/templates/java-notifications/ @RasimAghayev
+/templates/python-notifications/ @RasimAghayev
+/templates/node-notifications/ @RasimAghayev
+/templates/rust-notifications/ @RasimAghayev
+
+/kubernetes/ @RasimAghayev
+/docker/ @RasimAghayev
+.github/workflows/ @RasimAghayev
+
+SECURITY.md @RasimAghayev
+.github/dependabot.yml @RasimAghayev
+/templates/*/src/**/notifications/** @RasimAghayev
+/templates/*/src/**/channels/** @RasimAghayev
+/templates/*/src/**/providers/** @RasimAghayev
